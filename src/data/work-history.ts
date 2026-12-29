@@ -13,7 +13,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Ramp",
     title: "Staff Software Engineer",
     description:
-      "",
+      "I lead web frontend development for the AP Coworker agents in Ramp Bill Pay. My work includes LLM-powered OCR to reduce manual data entry and automatic matching of purchase order line items to bills using LLMs. I helped build an agent that recommends approvals based on policies that learn over time, helping users automate bill creation, and an inbox agent that automatically processes bills, invoices, vendor credits, and supporting documents directly into Ramp.",
   },
   {
     startTime: "2024",
@@ -21,7 +21,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Jolt AI",
     title: "Principal Software Engineer",
     description:
-      "Full-stack engineering building out the platform using Remix, React, Node, and NestJS. Jolt is an AI codegen tool that takes a coding task, generates an editable file-by-file plan for you to review, and then outputs the resulting code to a git branch or local files on your machine. Jolt was acquired by Ramp in late 2025.",
+      "I helped build the Jolt platform across the stack using Remix, React, Node.js, and NestJS. Jolt is an AI coding tool that turns a coding task into an editable, file-by-file plan for review, then writes the resulting code to a Git branch or local files. Ramp acquired Jolt in late 2025.",
   },
   {
     startTime: "2022",
@@ -29,7 +29,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Formidable",
     title: "CTO",
     description:
-      "I headed up the engineering, design, and product delivery organization and manage the engineering leadership team. Formidable is a global design, product, and engineering agency with a team of over 80 employees servicing clients such as Puma, Starbucks, Walmart, The Atlantic, and TechStyle. I helped lead the company through a successful acquisition by NearForm in 2023.",
+      "I led the engineering, design, and product delivery organization and managed the engineering leadership team at Formidable, a global design, product, and engineering agency. The agency’s team of over 80 employees served clients including Puma, Starbucks, Walmart, The Atlantic, and TechStyle. I helped lead the company through its acquisition by NearForm in 2023.",
   },
   {
     startTime: "2020",
@@ -37,7 +37,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Formidable",
     title: "Director of Engineering",
     description:
-      "I managed client projects and a team of engineering managers with a focus on mobile and web applications. Worked with our Business Development team on sales, staffing, and client success.",
+      "I managed client projects and a team of engineering managers focused on mobile and web applications. I worked with our business development team on sales, staffing, and client success.",
   },
   {
     startTime: "2016",
@@ -45,7 +45,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Formidable",
     title: "Principal Software Engineer & Manager",
     description:
-      "I led a team of developers, hired and on–boarded new team members, and worked on several mobile and web React, Node, and GraphQL-based projects.",
+      "I led a team of developers, hired and onboarded new team members, and worked on several mobile and web projects using React, Node.js, and GraphQL.",
   },
   {
     startTime: "2015",
@@ -53,7 +53,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Modus Create",
     title: "Senior Software Engineer",
     description:
-      "Led the front-end development efforts of several lab projects for Marriott. Worked on a rewrite of a regional product site using React with server side rendering for Uniqlo.",
+      "I led frontend development on several lab projects for Marriott. I also helped rewrite a regional product site for Uniqlo using server-rendered React.",
   },
   {
     startTime: "2010",
@@ -61,7 +61,7 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Object Systems Group",
     title: "Software Engineer",
     description:
-      "Consulted for the Barclaycard Bespoke Offers iOS native app using UIKit and Objective-C. My daily responsibilities included sprint planning, working with product owners on design and experience, architecture, and feature development.",
+      "I consulted on the Barclaycard Bespoke Offers iOS app, working with UIKit and Objective-C. My work included sprint planning, app architecture, feature development, and collaborating with product owners on design and user experience.",
   },
   {
     startTime: "2008",
@@ -69,6 +69,6 @@ export const workHistory: WorkHistoryItem[] = [
     company: "Las Vegas Gaming, Inc.",
     title: "Software Engineer",
     description:
-      "Assisted software development by co-designing the interface and unit testing for a slot machine entertainment portal macOS application written in Cocoa and Objective-C.",
+      "I helped build a macOS slot machine entertainment portal using Cocoa and Objective-C, co-designing the interface and contributing to unit testing.",
   },
 ]
